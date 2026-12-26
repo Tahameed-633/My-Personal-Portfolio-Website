@@ -5,10 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <style>
-            #main-heading{
-                color:brown;
-                font-size:35px;
-            }
+           
             .intro{
                 color:darkorange;
                 font-size:20px;
@@ -25,7 +22,7 @@
             #about-section{
                 border:2px solid black;
                 padding:50px 40px 50px 40px;
-                width:600px;
+                width:450px;
                 height:600;
                 background-color:darkslategrey;
                 border-radius:50px;
@@ -35,11 +32,32 @@
             #contact-section{
                  border:2px solid black;
                 padding:50px 40px;
-                width:600px;
+                width:450px;
                 height:200px;
                 background-color:darkslategrey;
                 border-radius:50px;
+                display:inline-block;
+            }
+            #project-section{
+                border:2px solid black;
+                padding:50px 40px;
+                width:450px;
+                height:250px;
+                background-color:darkslategrey;
+                border-radius:50px;
                 display:block;
+            }
+            #main-heading{
+                  border:2px solid black;
+                padding:50px 40px;
+                width:450px;
+                
+                background-color:darkslategrey;
+                border-radius:50px;
+                display:block;
+            }
+            .home{
+                color:darkorange;
             }
             img {
                 width:220px;
@@ -48,15 +66,26 @@
                 border-radius:50%;
                 margin:20px auto;
             }
+            .projects{
+                color:darkorange;
+                text-align:center;
+            }
      
 #about-section a{
     color:white;
+    text-decoration:none;
+}
+#project-section a{
+    color:darkorange;
     text-decoration:none;
 }
 .navbar{
     display:flex;
     align-items:center;
     justify-content:space-between;
+}
+h1{
+    color:white;
 }
         </style>
         
@@ -67,12 +96,22 @@
             <h2>My Portfolio</h2>
         </nav>
         <div class="nav-links">
+            <a href="#main-heading">Home</a>
             <a href="#about-section">About</a>
             <a href="#contact-section">Contact</a>
+            <a href="#project-section">Projects</a>
+            <div id="main-heading">
+                <h1>Welcome To My Portfolio</h1>
+                <p class="home">
+                    Hi! I am Tahameed Karim.
+                    I am a CSE undergraduate student at East West University.
+                    This is my personal portfolio website.
+                </p>
+            </div>
         </div>
-        <h1 id="main-heading">Welcome To My Portfolio</h1>
+        
         <div id="about-section">
-            <h2 class="intro">About Me</h2>
+            <h1>About Me</h1>
         <p class="intro">Hello! I am Tahameed Karim</p>
         <p class="intro">I am a <strong>CSE</strong> undergraduate.</p>
         <p class="intro">
@@ -82,19 +121,75 @@
         <img src="photo.png" alt="My Profile Photo" width="200" height="200">
         <p class="intro">
             <strong>GitHub:</strong><a href="https://github.com/Tahameed-633" 
-            target="_blank" rel="noopener noreferrer">Visit My GitHub</a>
+            target="_blank" rel="noopener noreferrer">Tahameed-633</a>
         </p>
         
         </div>
         <div id="contact-section">
-            <h2 class="contact">Contact Me</h2>
+            <h1>Contact Me</h1>
         <p class="contact">
             <strong>Email</strong>:<a href="mailto:tahameedkarim@gmail.com">tahameedkarim@gmail.com</a>
         </p>
         <p class="contact">
             <strong>Phone</strong>:<a href="tel:01331529976">01331529976</a>
         </p>
+        <p class="contact">
+            <strong>LinkedIn</strong> : <a href="https://www.linkedin.com/in/tahameed-karim-64338a317/"
+            target="_blank" rel="noopener noreferrer">Tahameed Karim</a>
+
+        </p>
+        <p class="contact">
+            <strong>Facebook</strong> : <a href="https://www.facebook.com/tahmeed.karim.7"
+            target="_blank" rel="noopener noreferrer">Tahmeed Karim</a>
+        </p>
         </div>
-        
+        <div id="project-section">
+            <h1>My Projects</h1>
+        <p class="projects">
+            <a href="https://github.com/Tahameed-633/Online-Food-Ordering-System" 
+            target="_blank" rel="noopener noreferrer">Online Food Ordering System
+        </a>
+        <br>
+        <a href="https://github.com/Tahameed-633/MediCare-Hospital-Network"
+        target="_blank" rel="noopener noreferrer">
+        MediCare Hospital MediCare-Hospital-Network
+    </a>
+    <br>
+    <a href="https://github.com/Tahameed-633/Codeforces-solved-problem"
+    target="_blank" rel="noopener noreferrer">Codeforces Solved Problems
+
+    </a>
+    <br>
+    <a href="https://github.com/Tahameed-633/Bill-Calculator" 
+    target="_blank" rel="noopener noreferrer">Bill Calculator
+</a>
+<br>
+      <a href="https://github.com/Tahameed-633/Library-Management-System" 
+    target="_blank" rel="noopener noreferrer">Library Management System
+</a>
+<br>
+      <a href="https://github.com/Tahameed-633/Car-Showroom-Management-System" 
+    target="_blank" rel="noopener noreferrer">Car Showroom Management System
+</a>
+<br>
+      <a href="https://github.com/Tahameed-633/Fibonacci-Heap" 
+    target="_blank" rel="noopener noreferrer">Fibonacci Heap
+</a>
+<br>
+      <a href="https://github.com/Tahameed-633/Luminous-technologies" 
+    target="_blank" rel="noopener noreferrer">
+    Luminous Technologies Construction Equipment Rnter & Seller Company Website
+</a>
+<br>
+      <a href="https://github.com/Tahameed-633/Multi-Router-Network-Design-with-Static-Routing" 
+    target="_blank" rel="noopener noreferrer">Multi Router Network Design With Static Routing
+</a>
+<br>
+<a href="https://github.com/Tahameed-633/Student-Performance-Analysis-using-Python-Pandas-"
+target="_blank" rel="noopener" noreferrer>Student Performance Analysis Using Python Pandas
+
+</a>
+        </p>
+        </div>
     </body>
 </html>
