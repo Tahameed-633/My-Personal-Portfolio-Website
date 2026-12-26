@@ -1,5 +1,5 @@
 Personal Portfolio Website
-A personal portfolio website built with HTML5 and CSS3 to showcase my profile, academic background, contact information, and programming projects. Currently a work in progress.
+
 # Personal Portfolio Website
 
 A simple and responsive personal portfolio website built using **HTML5 and CSS3**. This website introduces me, highlights my academic background, provides my contact information, and showcases my programming projects.
