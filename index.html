@@ -7,8 +7,9 @@
         <style>
            
             .intro{
-                color:darkorange;
+                color:white;
                 font-size:20px;
+                line-height:1.8;
                 
             }
             .contact{
@@ -20,176 +21,299 @@
                 text-decoration:none;
             }
             #about-section{
-                border:2px solid black;
+                border:none;
                 padding:50px 40px 50px 40px;
-                width:450px;
-                height:600;
-                background-color:darkslategrey;
-                border-radius:50px;
-                display:block;
+                width:100%;
+               height:auto;
+                background-color:palegoldenrod;
+                border-radius:0;
+                
                 
             }
             #contact-section{
-                 border:2px solid black;
-                padding:50px 40px;
-                width:450px;
-                height:200px;
-                background-color:darkslategrey;
-                border-radius:50px;
-                display:inline-block;
+                 border:none;
+                padding:60px 40px;
+                width:100%;
+                height:auto;
+                background-color:maroon;
+                border-radius:0;
+                
             }
             #project-section{
-                border:2px solid black;
-                padding:50px 40px;
-                width:450px;
-                height:250px;
-                background-color:darkslategrey;
-                border-radius:50px;
-                display:block;
+                border:none;
+                padding:60px 40px;
+                width:100%;
+                height:auto;
+                background-color:darkkhaki;
+                border-radius:0;
+                
             }
             #main-heading{
-                  border:2px solid black;
+                  
                 padding:50px 40px;
-                width:450px;
+                width:100%;
+                height:auto;
+                background-color:lightslategray;
+                border-radius:0;
+                border:none;
                 
-                background-color:darkslategrey;
-                border-radius:50px;
-                display:block;
+            }
+            body{
+                margin:0;
+                padding-top:80px;
             }
             .home{
-                color:darkorange;
+                color:white;
             }
             img {
+                display:block;
                 width:220px;
                 height:220px;
                 object-fit:cover;
                 border-radius:50%;
                 margin:20px auto;
             }
+           
             .projects{
-                color:darkorange;
+                display:flex;
+                flex-wrap:wrap;
+                justify-content:center;
+                align-items:space-between;
+                gap:20px;
                 text-align:center;
+                color:darkorange;
+                padding:0;
             }
-     
+            .projects li{
+                background-color:black;
+                width:250px;
+                border:2px solid darkblue;
+                border-radius:15px;
+                padding:25px;
+            }
+            
+           
 #about-section a{
     color:white;
     text-decoration:none;
 }
-#project-section a{
+#project-section .projects li a:hover{
+    color:red;
+}
+#project-section .projects li a{
     color:darkorange;
-    text-decoration:none;
 }
 .navbar{
     display:flex;
     align-items:center;
     justify-content:space-between;
+    flex-wrap:wrap;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+}
+.nav-links a:hover{
+    color:red;
+
 }
 h1{
-    color:white;
+    color:red;
 }
+*{
+    box-sizing:border-box;
+}
+header{
+    background-color:black;
+    color:darkorange;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    z-index:1000;
+}
+.about-container{
+    display:flex;
+    background-color:darkkhaki;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    color:darkblue;
+    width:100%;
+    max-width:900px;
+    padding:40px 30px;
+    margin:30px auto;
+    height:auto;
+    border:5px solid black;
+    border-radius:20px;
+}
+.about-container h2{
+    flex-basis:100%;
+    margin:0;
+}
+.image{
+    flex:1;
+    min-width:220px;
+}
+.degree,.inst,.intr{
+    flex:1;
+   min-width:150px;
+}
+.image img{
+    margin:0 auto;
+    
+}
+
         </style>
         
     </head>
 
     <body>
+       <header>
         <nav class="navbar">
-            <h2>My Portfolio</h2>
-        </nav>
-        <div class="nav-links">
+            <h1>My Portfolio</h1>
+             <div class="nav-links">
             <a href="#main-heading">Home</a>
             <a href="#about-section">About</a>
             <a href="#contact-section">Contact</a>
             <a href="#project-section">Projects</a>
-            <div id="main-heading">
+            </div>
+        </nav>
+       </header>
+       <section id="main-heading">
                 <h1>Welcome To My Portfolio</h1>
                 <p class="home">
                     Hi! I am Tahameed Karim.
                     I am a CSE undergraduate student at East West University.
                     This is my personal portfolio website.
                 </p>
-            </div>
-        </div>
-        
-        <div id="about-section">
+            </section>
+
+            <section id="about-section">
+
             <h1>About Me</h1>
-        <p class="intro">Hello! I am Tahameed Karim</p>
-        <p class="intro">I am a <strong>CSE</strong> undergraduate.</p>
-        <p class="intro">
-            I am currently studying <strong>CSE</strong> at <strong>East West University</strong>
-        </p>
-        <p class="intro">My major is <em>Data Science</em>.</p>
-        <img src="photo.png" alt="My Profile Photo" width="200" height="200">
-        <p class="intro">
-            <strong>GitHub:</strong><a href="https://github.com/Tahameed-633" 
-            target="_blank" rel="noopener noreferrer">Tahameed-633</a>
-        </p>
-        
-        </div>
-        <div id="contact-section">
+
+<div class="about-container">
+<h2>Hi! I am Tahameed Karim.
+CSE undergraduate at EWU.</h2>
+
+<div class="image">
+ <img src="photo.png" alt="My Profile Photo" width="200" height="200">
+</div>
+
+
+<div class="degree">
+    <p><strong>Education</strong></p>
+<p><strong>BSc</strong> in <strong>CSE</strong></p>
+</div>
+
+
+<div class="inst">
+   
+<p><strong>University</strong><br>
+<strong><em>East West University</em></strong>
+</p>
+</div>
+
+
+<div class="intr">
+     <p><strong>Interests</strong></p>
+<p><em>Problem Solving</em><br>
+<em>Web Development</em><br>
+<em>Data Science & Machine Learning</em><br>
+<em>Networking & Cyber Security</em>
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+ <section id="contact-section">
             <h1>Contact Me</h1>
         <p class="contact">
             <strong>Email</strong>:<a href="mailto:tahameedkarim@gmail.com">tahameedkarim@gmail.com</a>
         </p>
-        <p class="contact">
-            <strong>Phone</strong>:<a href="tel:01331529976">01331529976</a>
-        </p>
-        <p class="contact">
+       <p class="contact">
             <strong>LinkedIn</strong> : <a href="https://www.linkedin.com/in/tahameed-karim-64338a317/"
             target="_blank" rel="noopener noreferrer">Tahameed Karim</a>
-
-        </p>
-        <p class="contact">
+</p>
+<p class="contact">
             <strong>Facebook</strong> : <a href="https://www.facebook.com/tahmeed.karim.7"
             target="_blank" rel="noopener noreferrer">Tahmeed Karim</a>
         </p>
-        </div>
-        <div id="project-section">
+         <p class="contact">
+            <strong>GitHub:</strong><a href="https://github.com/Tahameed-633" 
+            target="_blank" rel="noopener noreferrer">Tahameed-633</a>
+        </p>
+        </section>
+
+         
+       
+            
+       
+
+
+        <section id="project-section">
             <h1>My Projects</h1>
-        <p class="projects">
-            <a href="https://github.com/Tahameed-633/Online-Food-Ordering-System" 
+        <ul class="projects">
+<li>
+<a href="https://github.com/Tahameed-633/Online-Food-Ordering-System" 
             target="_blank" rel="noopener noreferrer">Online Food Ordering System
         </a>
-        <br>
-        <a href="https://github.com/Tahameed-633/MediCare-Hospital-Network"
-        target="_blank" rel="noopener noreferrer">
-        MediCare Hospital MediCare-Hospital-Network
+</li>
+<li>
+<a href="https://github.com/Tahameed-633/MediCare-Hospital-Network"
+target="_blank" rel="noopener noreferrer">
+        MediCare-Hospital-Network
     </a>
-    <br>
-    <a href="https://github.com/Tahameed-633/Codeforces-solved-problem"
-    target="_blank" rel="noopener noreferrer">Codeforces Solved Problems
-
-    </a>
-    <br>
-    <a href="https://github.com/Tahameed-633/Bill-Calculator" 
+</li>
+<li>
+<a href="https://github.com/Tahameed-633/Codeforces-solved-problem"
+target="_blank" rel="noopener noreferrer">Codeforces Solved Problems
+</a>
+</li>
+    <li>
+           <a href="https://github.com/Tahameed-633/Bill-Calculator" 
     target="_blank" rel="noopener noreferrer">Bill Calculator
 </a>
-<br>
-      <a href="https://github.com/Tahameed-633/Library-Management-System" 
+</li>
+<li>
+    <a href="https://github.com/Tahameed-633/Library-Management-System" 
     target="_blank" rel="noopener noreferrer">Library Management System
 </a>
-<br>
-      <a href="https://github.com/Tahameed-633/Car-Showroom-Management-System" 
+</li>
+<li>
+<a href="https://github.com/Tahameed-633/Car-Showroom-Management-System" 
     target="_blank" rel="noopener noreferrer">Car Showroom Management System
 </a>
-<br>
+</li>
+<li>
       <a href="https://github.com/Tahameed-633/Fibonacci-Heap" 
     target="_blank" rel="noopener noreferrer">Fibonacci Heap
 </a>
-<br>
-      <a href="https://github.com/Tahameed-633/Luminous-technologies" 
+</li>
+<li>
+<a href="https://github.com/Tahameed-633/Luminous-technologies" 
     target="_blank" rel="noopener noreferrer">
     Luminous Technologies Construction Equipment Rnter & Seller Company Website
 </a>
-<br>
-      <a href="https://github.com/Tahameed-633/Multi-Router-Network-Design-with-Static-Routing" 
+</li>
+<li>
+<a href="https://github.com/Tahameed-633/Multi-Router-Network-Design-with-Static-Routing" 
     target="_blank" rel="noopener noreferrer">Multi Router Network Design With Static Routing
 </a>
-<br>
+</li>
+<li>
 <a href="https://github.com/Tahameed-633/Student-Performance-Analysis-using-Python-Pandas-"
-target="_blank" rel="noopener" noreferrer>Student Performance Analysis Using Python Pandas
+target="_blank" rel="noopener noreferrer">Student Performance Analysis Using Python Pandas
 
 </a>
-        </p>
-        </div>
+</li>
+</ul>
+        </section>
     </body>
 </html>
