@@ -5,19 +5,23 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <style>
+            :root{
+    --bg-main: #09090B;
+    --bg-section: #18181B;
+    --bg-card: #27272A;
+    --accent: #A78BFA;
+    --text-main: #FAFAFA;
+}
            
             .intro{
-                color:white;
+                color:#FAFAFA;
                 font-size:20px;
                 line-height:1.8;
                 
             }
-            .contact{
-                color:darkorange;
-                font-size:20px;
-            }
+           
             .contact a{
-                color:whitesmoke;
+                color:#A78BFA;
                 text-decoration:none;
             }
             #about-section{
@@ -25,7 +29,7 @@
                 padding:50px 40px 50px 40px;
                 width:100%;
                height:auto;
-                background-color:palegoldenrod;
+                background-color:#18181B;
                 border-radius:0;
                 
                 
@@ -35,7 +39,7 @@
                 padding:60px 40px;
                 width:100%;
                 height:auto;
-                background-color:maroon;
+                background-color:#18181B;
                 border-radius:0;
                 
             }
@@ -44,7 +48,7 @@
                 padding:60px 40px;
                 width:100%;
                 height:auto;
-                background-color:darkkhaki;
+                background-color:#18181B;
                 border-radius:0;
                 
             }
@@ -53,7 +57,7 @@
                 padding:50px 40px;
                 width:100%;
                 height:auto;
-                background-color:lightslategray;
+                background-color:var(--bg-main);
                 border-radius:0;
                 border:none;
                 
@@ -63,7 +67,7 @@
                 padding-top:80px;
             }
             .home{
-                color:white;
+                color:#FAFAFA;
             }
             img {
                 display:block;
@@ -78,30 +82,44 @@
                 display:flex;
                 flex-wrap:wrap;
                 justify-content:center;
-                align-items:space-between;
+                
                 gap:20px;
                 text-align:center;
-                color:darkorange;
+                color:#A78BFA;
                 padding:0;
             }
             .projects li{
-                background-color:black;
+                background-color: #27272A;
                 width:250px;
-                border:2px solid darkblue;
+                border:2px solid var(--accent);
                 border-radius:15px;
                 padding:25px;
             }
-            
-           
-#about-section a{
-    color:white;
-    text-decoration:none;
-}
+
 #project-section .projects li a:hover{
-    color:red;
+    color:var(--text-main);
 }
 #project-section .projects li a{
-    color:darkorange;
+    color:#A78BFA;
+}
+.contact-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.contact {
+    width:250px;
+    color:#FAFAFA;
+    background-color:#27272A;
+    border:2px solid var(--accent);
+    border-radius:15px;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
 }
 .navbar{
     display:flex;
@@ -110,23 +128,23 @@
     flex-wrap:wrap;
 }
 .nav-links a{
-    color:white;
+    color:#A78BFA;
     text-decoration:none;
     margin:10px;
 }
 .nav-links a:hover{
-    color:red;
+    color:var(--text-main);
 
 }
 h1{
-    color:red;
+    color:#FAFAFA;
 }
 *{
     box-sizing:border-box;
 }
 header{
     background-color:black;
-    color:darkorange;
+    color:#FAFAFA;
     position:fixed;
     left:0;
     top:0;
@@ -135,12 +153,12 @@ header{
 }
 .about-container{
     display:flex;
-    background-color:darkkhaki;
+    background-color:#18181B;
     justify-content:space-between;
     align-items:center;
     flex-wrap:wrap;
     gap:20px;
-    color:darkblue;
+    color:#FAFAFA;
     width:100%;
     max-width:900px;
     padding:40px 30px;
@@ -165,6 +183,27 @@ header{
     margin:0 auto;
     
 }
+button{
+    color:#09090B;
+    background-color:#A78BFA;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background-color:#FAFAFA;
+    color:#09090B;
+}
+.button-container{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+main{
+    background-color:var(--bg-section);
+}
 
         </style>
         
@@ -179,9 +218,12 @@ header{
             <a href="#about-section">About</a>
             <a href="#contact-section">Contact</a>
             <a href="#project-section">Projects</a>
+            
             </div>
         </nav>
+
        </header>
+       <main>
        <section id="main-heading">
                 <h1>Welcome To My Portfolio</h1>
                 <p class="home">
@@ -189,6 +231,11 @@ header{
                     I am a CSE undergraduate student at East West University.
                     This is my personal portfolio website.
                 </p>
+                <div class="button-container">
+                    <a href="#about-section"><button>About Me</button></a>
+                    <a href="#project-section"><button>View My Projects</button></a>
+                    <a href="#contact-section"><button>Contact</button></a>
+                </div>
             </section>
 
             <section id="about-section">
@@ -234,28 +281,24 @@ CSE undergraduate at EWU.</h2>
 
  <section id="contact-section">
             <h1>Contact Me</h1>
-        <p class="contact">
-            <strong>Email</strong>:<a href="mailto:tahameedkarim@gmail.com">tahameedkarim@gmail.com</a>
-        </p>
-       <p class="contact">
-            <strong>LinkedIn</strong> : <a href="https://www.linkedin.com/in/tahameed-karim-64338a317/"
+            <div class="contact-container">
+        <div class="contact">
+            <strong>Email</strong><a href="mailto:tahameedkarim@gmail.com">tahameedkarim@gmail.com</a>
+        </div>
+       <div class="contact">
+            <strong>LinkedIn</strong><a href="https://www.linkedin.com/in/tahameed-karim-64338a317/"
             target="_blank" rel="noopener noreferrer">Tahameed Karim</a>
-</p>
-<p class="contact">
-            <strong>Facebook</strong> : <a href="https://www.facebook.com/tahmeed.karim.7"
+       </div>
+<div class="contact">
+            <strong>Facebook</strong><a href="https://www.facebook.com/tahmeed.karim.7"
             target="_blank" rel="noopener noreferrer">Tahmeed Karim</a>
-        </p>
-         <p class="contact">
-            <strong>GitHub:</strong><a href="https://github.com/Tahameed-633" 
+</div>
+         <div class="contact">
+            <strong>GitHub</strong><a href="https://github.com/Tahameed-633" 
             target="_blank" rel="noopener noreferrer">Tahameed-633</a>
-        </p>
+         </div>
+         </div>
         </section>
-
-         
-       
-            
-       
-
 
         <section id="project-section">
             <h1>My Projects</h1>
@@ -315,5 +358,6 @@ target="_blank" rel="noopener noreferrer">Student Performance Analysis Using Pyt
 </li>
 </ul>
         </section>
+        </main>
     </body>
-</html>
+</html> 
