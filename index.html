@@ -19,7 +19,9 @@
                 line-height:1.8;
                 
             }
-           
+           #main-heading h1.highlight {
+    color: #A78BFA;
+}
             .contact a{
                 color:#A78BFA;
             
@@ -227,10 +229,65 @@ button:hover{
 main{
     background-color:var(--bg-section);
 }
+body { 
+    padding-top: 0; 
+}
+header { 
+    position: sticky;
+ }
+.navbar { 
+    padding: 0 40px;
+ }
+section { 
+    scroll-margin-top: 90px;
+ }
+
+.button-container { 
+    flex-wrap: wrap;
+ }
+.projects, .skills { 
+    list-style: none; padding: 0;
+ }
+.contact a {
+     max-width: 100%; overflow-wrap: anywhere; 
+    }
+.about-container {
+     border: 2px solid var(--accent);
+     }
+#skills-section { 
+    padding: 60px 40px;
+ }
+
+@media (max-width: 600px) {
+    header { position: static;
+     }
+    .navbar { 
+        justify-content: center; 
+        padding: 0 10px 10px;
+     }
+    .nav-links {
+         text-align: center;
+         }
+    #main-heading, #about-section, #contact-section,
+    #project-section, #skills-section {
+         padding: 40px 16px;
+         }
+    .about-container {
+         padding: 25px 15px;
+          text-align: center;
+         }
+    h1 { 
+        font-size: 26px;
+     }
+    h2 { 
+        font-size: 20px;
+     }
+}
 
         </style>
         
     </head>
+    
 
     <body>
        <header>
@@ -435,5 +492,28 @@ target="_blank" rel="noopener noreferrer">Student Performance Analysis Using Pyt
             </ul>
         </section>
         </main>
+        <script>
+        const my_name="Tahameed";
+        const heading=document.querySelector("#main-heading h1");
+        const default_text=heading.textContent;
+        const default_color=heading.style.color || "#FAFAFA";
+        let is_changed=false;
+        heading.addEventListener("click",function()
+    {
+       
+        if(!is_changed)
+        {
+            heading.textContent="Welcome"+" "+my_name+"!";
+            heading.style.color="#A78BFA";
+            is_changed=true;
+        }
+        else
+        {
+            heading.textContent=default_text;
+            heading.style.color=default_color;
+            is_changed=false;
+        }
+    });
+    </script>
     </body>
 </html> 
